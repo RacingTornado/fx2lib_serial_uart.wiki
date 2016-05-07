@@ -3,7 +3,7 @@ Welcome to the fx2lib_serial_uart wiki!
 ## **Currently Working:**
 
 
-Right now software UART kind of works(please see [Issue ](https://github.com/RacingTornado/fx2lib_serial_uart/issues/2) for more information.
+Right now software UART kind of works(please see [Issue ](https://github.com/RacingTornado/fx2lib_serial_uart/issues/2) for more information).
 
 Currently PA0 and PA1 are the pins being used . This can be changed by software. Using minicom this tool can be tested. Open up 2 terminals
 
